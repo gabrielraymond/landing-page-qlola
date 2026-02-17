@@ -1,0 +1,191 @@
+{
+  "state": {
+    "content": {
+      "Hero Section": {
+        "hero_section_image": {
+          "HeroSectionImage": {
+            "image": {
+              "contentType": "image",
+              "fileData": {
+                "altText": "Gedung BRI",
+                "fileUrl": "/gedung-bri.png"
+              }
+            },
+            "body1": {
+              "contentType": "text_view",
+              "textData": {
+                "Bahasa": "Solusi Komprehensif",
+                "English": "Comprehensive Solutions",
+                "Chinese": "综合解决方案"
+              }
+            },
+            "body2": {
+              "contentType": "text_view",
+              "textData": {
+                "Bahasa": "Layanan Terpercaya",
+                "English": "Trusted Services",
+                "Chinese": "值得信赖的服务"
+              }
+            },
+            "body3": {
+              "contentType": "text_view",
+              "textData": {
+                "Bahasa": "Inovasi Digital",
+                "English": "Digital Innovation",
+                "Chinese": "数字创新"
+              }
+            },
+            "icon1": {
+              "contentType": "icon",
+              "fileData": {
+                "altText": "Solution icon",
+                "fileUrl": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 24 24' fill='none' stroke='%23FFFFFF' stroke-width='2'%3E%3Cpath d='M12 2L2 7l10 5 10-5-10-5z'/%3E%3Cpath d='M2 17l10 5 10-5M2 12l10 5 10-5'/%3E%3C/svg%3E"
+              }
+            },
+            "icon2": {
+              "contentType": "icon",
+              "fileData": {
+                "altText": "Service icon",
+                "fileUrl": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 24 24' fill='none' stroke='%23FFFFFF' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 6v6l4 2'/%3E%3C/svg%3E"
+              }
+            },
+            "icon3": {
+              "contentType": "icon",
+              "fileData": {
+                "altText": "Innovation icon",
+                "fileUrl": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 24 24' fill='none' stroke='%23FFFFFF' stroke-width='2'%3E%3Cpath d='M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E"
+              }
+            }
+          }
+        },
+        "hero_section_login": {
+          "Login": {
+            "title": {
+              "contentType": "text_view",
+              "textData": {
+                "Bahasa": "Selamat Datang",
+                "English": "Your business growth starts here",
+                "Chinese": "欢迎"
+              }
+            },
+            "corp_id": {
+              "contentType": "form_placeholder",
+              "textData": {
+                "Bahasa": "ID Korporat",
+                "English": "Corporate ID",
+                "Chinese": "企业ID"
+              }
+            },
+            "user_id": {
+              "contentType": "form_placeholder",
+              "textData": {
+                "Bahasa": "ID Pengguna",
+                "English": "User ID",
+                "Chinese": "用户ID"
+              }
+            },
+            "password": {
+              "contentType": "form_placeholder",
+              "textData": {
+                "Bahasa": "Kata Sandi",
+                "English": "Password",
+                "Chinese": "密码"
+              }
+            },
+            "forgot_password": {
+              "contentType": "link",
+              "textData": {
+                "Bahasa": "Lupa Kata Sandi?",
+                "English": "Forgot Password?",
+                "Chinese": "忘记密码？"
+              },
+              "linkData": {
+                "link": "/forgot-password"
+              }
+            },
+            "text_button": {
+              "contentType": "text_view",
+              "textData": {
+                "Bahasa": "Masuk",
+                "English": "Log in",
+                "Chinese": "登录"
+              }
+            }
+          }
+        }
+      },
+      "Navbar Section": {
+        "navbar_section": {
+          "Navbar": {
+            "logo": {
+              "contentType": "image",
+              "fileData": {
+                "altText": "Qlola by BRI Logo",
+                "fileUrl": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='60' viewBox='0 0 200 60'%3E%3Crect width='200' height='60' fill='%230066CC' rx='8'/%3E%3Ctext x='100' y='35' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='bold' fill='white'%3EQlola by BRI%3C/text%3E%3C/svg%3E"
+              }
+            },
+            "our_service": {
+              "contentType": "text_view",
+              "textData": {
+                "Bahasa": "Layanan Kami",
+                "English": "Our Service",
+                "Chinese": "我们的服务"
+              }
+            },
+            "our_clients": {
+              "contentType": "text_view",
+              "textData": {
+                "Bahasa": "Klien Kami",
+                "English": "Our Clients",
+                "Chinese": "我们的客户"
+              }
+            },
+            "news": {
+              "contentType": "text_view",
+              "textData": {
+                "Bahasa": "Berita",
+                "English": "News",
+                "Chinese": "新闻"
+              }
+            },
+            "contact_us": {
+              "contentType": "text_view",
+              "textData": {
+                "Bahasa": "Hubungi Kami",
+                "English": "Contact Us",
+                "Chinese": "联系我们"
+              }
+            },
+            "faq": {
+              "contentType": "text_view",
+              "textData": {
+                "Bahasa": "FAQ",
+                "English": "FAQ",
+                "Chinese": "常见问题"
+              }
+            },
+            "login": {
+              "contentType": "text_view",
+              "textData": {
+                "Bahasa": "Masuk",
+                "English": "Login",
+                "Chinese": "登录"
+              }
+            },
+            "register": {
+              "contentType": "text_view",
+              "textData": {
+                "Bahasa": "Daftar",
+                "English": "Register",
+                "Chinese": "注册"
+              }
+            }
+          }
+        }
+      }
+    },
+    "selectedLanguage": "English",
+    "timestamp": 0
+  },
+  "version": 1
+}
