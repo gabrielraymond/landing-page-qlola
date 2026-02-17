@@ -15,6 +15,9 @@ import { FloatingChatButton } from '@/components/FloatingChatButton';
 import { FeaturesSection } from '@/components/FeaturesSection';
 import { AwardsSection } from '@/components/AwardsSection';
 import { TestimonialsSection } from '@/components/TestimonialsSection';
+import { InsightsSection } from '@/components/InsightsSection';
+import { Footer } from '@/components/Footer';
+import { FAQModal } from '@/components/FAQModal';
 import { loadConfig, saveConfig, getDefaultConfig } from '@/utils/configManager';
 import { LanguageManager, Language } from '@/utils/languageManager';
 import { AppConfig } from '@/types/config';
@@ -23,6 +26,7 @@ export default function Home() {
   const [config, setConfig] = useState<AppConfig | null>(null);
   const [languageManager, setLanguageManager] = useState<LanguageManager | null>(null);
   const [currentLanguage, setCurrentLanguage] = useState<Language>('Bahasa');
+  const [isFAQModalOpen, setIsFAQModalOpen] = useState(false);
 
   // Load configuration on mount
   useEffect(() => {
@@ -270,6 +274,76 @@ export default function Home() {
               imageAlt: 'Corporate building'
             }
           ]}
+        />
+
+        {/* Insights Section */}
+        <InsightsSection
+          title="Latest Insights"
+          bgColor="#F5F7FA"
+          insights={[
+            {
+              id: 1,
+              title: 'BRI Ranks No. 1 at the 2025 Euromoney Trade Finance Awards',
+              category: 'News',
+              date: 'Monday, 20 May 2025',
+              time: '09:18 AM',
+              image: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80',
+              imageAlt: 'Award ceremony'
+            },
+            {
+              id: 2,
+              title: 'Qlola by BRI Wins at the 2025 Indonesia Innovation Awards',
+              category: 'News',
+              date: 'Thursday, 6 November 2025',
+              time: '10:16 AM',
+              image: 'https://images.unsplash.com/photo-1511578314322-379afb476865?w=800&q=80',
+              imageAlt: 'Innovation award'
+            },
+            {
+              id: 3,
+              title: 'Digital Transformation in Trade Finance: The Future is Now',
+              category: 'News',
+              date: 'Friday, 15 December 2025',
+              time: '02:30 PM',
+              image: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=800&q=80',
+              imageAlt: 'Digital transformation'
+            },
+            {
+              id: 4,
+              title: 'How Qlola Streamlines Cross-Border Transactions',
+              category: 'News',
+              date: 'Tuesday, 10 January 2026',
+              time: '11:45 AM',
+              image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80',
+              imageAlt: 'Business meeting'
+            }
+          ]}
+        />
+
+        {/* Footer */}
+        <Footer
+          bgColor="#1B50B6"
+          headOffice={{
+            address: 'Jl. Jenderal Sudirman Kav. 44-46, Jakarta 10210, Indonesia',
+            phone: '1500001',
+            email: 'Qlola@bri.co.id'
+          }}
+          aboutLinks={[
+            { label: 'FAQ', href: '/faq', external: true },
+            { label: 'Contact Us', href: '/contact', external: true },
+            { label: 'Privacy Policy', href: '/privacy', external: true }
+          ]}
+          licensingText="BRI is licensed and supervised by the Financial Services Authority (OJK) and is a member of the Indonesia Deposit Insurance Corporation (LPS). Deposits are guaranteed up to IDR 2 billion per customer per bank. For the latest guaranteed interest rate, please"
+          licensingLinkText="visit here"
+          licensingLinkHref="https://www.bri.co.id"
+          copyright="© 2026 PT. Bank Rakyat Indonesia (Persero) Tbk. | All Rights Reserved."
+          onFAQClick={() => setIsFAQModalOpen(true)}
+        />
+
+        {/* FAQ Modal */}
+        <FAQModal
+          isOpen={isFAQModalOpen}
+          onClose={() => setIsFAQModalOpen(false)}
         />
 
         {/* Floating Chat Button */}

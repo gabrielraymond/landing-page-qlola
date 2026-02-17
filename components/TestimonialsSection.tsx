@@ -68,12 +68,12 @@ export const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({
   return (
     <section 
       ref={sectionRef}
-      className={`lp-py-16 md:lp-py-20 lg:lp-py-24 lp-px-6 md:lp-px-8 lg:lp-px-12 lp-transition-all lp-duration-1000 lp-ease-out ${
+      className={`lp-py-16 md:lp-py-20 lg:lp-py-24 lp-px-6 md:lp-px-8 lg:lp-px-12 lp-transition-all lp-duration-[900ms] lp-ease-out ${
         isVisible 
-          ? 'lp-opacity-100 lp-translate-y-0' 
-          : 'lp-opacity-0 lp-translate-y-12'
+          ? 'lp-opacity-100 lp-scale-100' 
+          : 'lp-opacity-0 lp-scale-90'
       }`}
-      style={{ backgroundColor: bgColor }}
+      style={{ backgroundColor: bgColor, transformOrigin: 'center' }}
     >
       <div className="lp-max-w-[1400px] lp-mx-auto">
         <div className="lp-bg-white lp-rounded-[32px] md:lp-rounded-[40px] lp-overflow-hidden lp-shadow-2xl">

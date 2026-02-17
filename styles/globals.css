@@ -8,9 +8,24 @@
   --background-end-rgb: 255, 255, 255;
 }
 
+html {
+  overflow-x: hidden;
+  overflow-y: scroll; /* Always show scrollbar to prevent layout shift */
+  scroll-behavior: smooth;
+}
+
 body {
   color: rgb(var(--foreground-rgb));
   background: rgb(var(--background-end-rgb));
   margin: 0;
   padding: 0;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Prevent layout shift from scroll reveal animations */
+section[class*="lp-translate-y"] {
+  will-change: transform, opacity;
+  /* Ensure transform doesn't affect document flow */
+  transform-style: preserve-3d;
 }

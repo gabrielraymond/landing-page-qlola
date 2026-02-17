@@ -62,11 +62,12 @@ export const FeaturesSection: React.FC<FeaturesSectionProps> = ({ title, cards }
   return (
     <section 
       ref={sectionRef}
-      className={`lp-py-12 md:lp-py-16 lg:lp-py-20 lp-px-4 md:lp-px-6 lg:lp-px-12 lp-bg-gray-50 lp-transition-all lp-duration-1000 lp-ease-out ${
+      className={`lp-py-12 md:lp-py-16 lg:lp-py-20 lp-px-4 md:lp-px-6 lg:lp-px-12 lp-bg-gray-50 lp-transition-all lp-duration-[900ms] lp-ease-out ${
         isVisible 
-          ? 'lp-opacity-100 lp-translate-y-0' 
-          : 'lp-opacity-0 lp-translate-y-12'
+          ? 'lp-opacity-100 lp-scale-100' 
+          : 'lp-opacity-0 lp-scale-90'
       }`}
+      style={{ transformOrigin: 'center' }}
     >
       {/* Header */}
       <div className="lp-max-w-[1400px] lp-mx-auto lp-mb-8 md:lp-mb-10 lg:lp-mb-12">
